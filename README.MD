@@ -1,7 +1,7 @@
 <h1 align="center">Jareer Abdullah</h1>
 
 <p align="center">
-  I'm Jareer (born 2007), from Abbottabad, Pakistan, I'm the creator of <a href="https://github.com/jub0t/Concat"><b>Concat</b></a>, the open-source CapCut alternative video-editor.
+  I'm Jareer (born 2007) from Abbottabad, Pakistan. I'm the creator of <a href="https://github.com/jub0t/Concat"><b>Concat</b></a>, the open-source CapCut alternative video-editor.
 </p>
 
 <p align="center">
